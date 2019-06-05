@@ -1,0 +1,13 @@
+= Reference OpenSource projects =
+== Stanford Doggo ==
+''Stanford Doggo is an open source quadruped robot that jumps, flips, and trots!''
+
+Has spring implementation in firmware.
+
+Source code: https://github.com/casainho/StanfordDoggoProject
+
+Videos:<br>
+- https://www.youtube.com/watch?v=2E82o2pP9Jo<br>
+- https://www.youtube.com/watch?v=YeUpceVrUfg<br>
+
+
