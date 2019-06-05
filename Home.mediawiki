@@ -10,4 +10,10 @@ Videos:<br>
 - https://www.youtube.com/watch?v=2E82o2pP9Jo<br>
 - https://www.youtube.com/watch?v=YeUpceVrUfg<br>
 
+= Various =
+== OpenTorque test ==
+Holding torque
+https://www.youtube.com/watch?v=n_CiCqIRS2E
 
+
+Robot actuator: https://www.youtube.com/watch?v=_Z-RNWdVtLc
